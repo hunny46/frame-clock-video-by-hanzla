@@ -1,4 +1,4 @@
-# Frame Clock Video
+# Frame Clock Video by Hanzla
 
 Build seekable HTML video sequences with an explicit frame clock and visible render checks.
 
